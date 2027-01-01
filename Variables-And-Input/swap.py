@@ -1,4 +1,4 @@
-#  Question 005 — Swap two variables without a temporary variable.
+#  Question — Swap two variables without a temporary variable.
 # YOUR SOLUTION:
 
 a=input("a: ")
